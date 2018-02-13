@@ -18,7 +18,7 @@ https://docs.google.com/spreadsheets/d/1sr65d_6E5RFlWl1FxhP9RSiY4Cdp25YHMdjbPiln
 ## Design  
   
 **Design Master File**  
-See Sketch Scaling Example - https://sketch.cloud/s/aMgLD   
+https://sketch.cloud/s/0ApPe  
   
 ***
   
