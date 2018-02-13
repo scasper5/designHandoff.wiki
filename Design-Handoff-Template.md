@@ -4,6 +4,7 @@
   
 **Style Sheet (Google Sheet)**  
 https://docs.google.com/spreadsheets/d/1pHXhbTsaoSJxf22hp25hVy2jNzzvrn8v6vXoe92Zn4w/edit?usp=sharing  
+(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)  
 
 **Animation Spec (Google Sheet)**  
   
