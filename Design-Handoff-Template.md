@@ -3,7 +3,13 @@
 ## Specifications  
   
 **Style Sheet (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1QeLteoCxpDn7sL9JAhkvlBWdtBIRU6-ZaRITGewYcVc/edit?usp=sharing  
+https://docs.google.com/spreadsheets/d/1pHXhbTsaoSJxf22hp25hVy2jNzzvrn8v6vXoe92Zn4w/edit?usp=sharing  
+
+**Animation Spec (Google Sheet)**  
+  
+**Cut Graphics - Android**  
+  
+**Cut Graphics - iOS**  
   
 ## Design  
   
