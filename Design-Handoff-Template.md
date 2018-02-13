@@ -7,6 +7,7 @@ https://docs.google.com/spreadsheets/d/1pHXhbTsaoSJxf22hp25hVy2jNzzvrn8v6vXoe92Z
 _(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
 
 **Animation Spec (Google Sheet)**  
+https://docs.google.com/spreadsheets/d/1sr65d_6E5RFlWl1FxhP9RSiY4Cdp25YHMdjbPilnUag/edit?usp=sharing  
   
 **Cut Graphics - Android**  
 (add dropbox link here)  
