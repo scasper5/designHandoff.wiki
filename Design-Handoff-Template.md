@@ -9,6 +9,9 @@ _(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)
 **Animation Spec (Google Sheet)**  
 https://docs.google.com/spreadsheets/d/1sr65d_6E5RFlWl1FxhP9RSiY4Cdp25YHMdjbPilnUag/edit?usp=sharing  
   
+**Scaling Redlines (As of 00/00)**  
+https://www.dropbox.com/s/kerp5bi0zyfe2pw/Tracker_specs.pdf?dl=0  
+  
 **Cut Graphics - Android**  
 (add dropbox link here)  
   
